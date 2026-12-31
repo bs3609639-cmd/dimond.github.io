@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Our year on the tree</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--snow:light-dark(#fff,#0f1f18);--ink:light-dark(#10291f,#eef5ef);--soft:light-dark(#4d6359,#a9bfb3);--line:light-dark(#a9bab1,#4a6557);--sky:light-dark(#ff8a2b,#b9480c);--fir:light-dark(#0f5138,#0a3a28);--card:light-dark(#fff,#142a20);--red:light-dark(#c4162f,#ff8a94);--btn:#c4162f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--snow);color:var(--ink);font:400 17px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Unbounded,"Golos Text",sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,4vw,34px)}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.in{max-width:1120px;margin:auto}
+button,.btn{font:600 16px/1.2 "Golos Text",system-ui,sans-serif;min-height:48px;padding:12px 22px;border:0;border-radius:24px;background:var(--btn);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.alt{background:none;color:inherit;border:2px solid currentColor}
+button:disabled{opacity:.6;cursor:default}
+input,textarea,select{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;width:100%;min-height:48px}
+textarea{resize:vertical;min-height:92px;display:block}
+:focus-visible{outline:3px solid #ffc83d;outline-offset:2px;box-shadow:0 0 0 2px #10291f}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--sky);color:light-dark(#10291f,#fff);overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:end;padding:0 max(5vw,16px)}
+header .txt{align-self:center;padding:40px 0 80px}
+h1{font-size:clamp(32px,5vw,52px)}
+header p{font-size:18px;max-width:34ch;margin:18px 0 24px}
+#tree{display:block;width:100%;max-width:520px;margin:auto;overflow:visible}
+.ball{cursor:pointer}.ball text{font:600 15px "Golos Text",sans-serif;fill:#fff;text-anchor:middle;pointer-events:none}
+.ball:focus-visible{outline:none}.ball:focus-visible circle{stroke:#ffc83d;stroke-width:4}
+@media(max-width:640px){header .in{grid-template-columns:minmax(0,1fr);gap:0}header .txt{padding:32px 0 8px}#tree{max-width:350px}}
+</style>
+<header><div class="in">
+<div class="txt">
+<h1>How was your 2026?</h1>
+<p>Answer a few questions and add your name. Your answer will become a bauble on our tree.</p>
+<button type="button" id="b-go">Start</button>
+</div>
+<svg id="tree" viewBox="0 0 400 470" role="group" aria-label="Tree with everyone’s baubles">
+<g fill="#fff" opacity=".85"><circle cx="40" cy="80" r="4"/><circle cx="92" cy="150" r="3"/><circle cx="330" cy="60" r="5"/><circle cx="370" cy="170" r="3"/><circle cx="28" cy="230" r="5"/><circle cx="345" cy="255" r="4"/><circle cx="110" cy="40" r="4"/><circle cx="275" cy="115" r="3"/><circle cx="60" cy="320" r="3"/><circle cx="385" cy="330" r="4"/></g>
+<path d="M-900 440Q-100 395 200 418T1300 430V480H-900Z" style="fill:var(--snow)"/>
+<path d="M182 395h36v48q-18 7-36 0z" fill="#6b3a1e"/><path d="M203 395h15v48q-7 4-15 4z" fill="#4f2914"/>
+<g fill="#0f5138">
+<path d="M200 215C225 290 300 370 368 402Q340 420 312 404Q285 424 256 407Q228 426 200 409Q172 426 144 407Q115 424 88 404Q60 420 32 402C100 370 175 290 200 215Z"/>
+<path d="M200 215C225 290 300 370 368 402Q340 420 312 404Q285 424 256 407Q240 418 224 416Q240 310 200 215Z" fill="#0b4130"/>
+<path d="M200 125C220 190 270 255 326 285Q302 302 276 288Q250 306 225 291Q200 306 175 291Q150 306 124 288Q98 302 74 285C130 255 180 190 200 125Z" fill="#17664a"/>
+<path d="M200 125C220 190 270 255 326 285Q302 302 276 288Q250 306 225 291Q232 210 200 125Z" fill="#115540"/>
+<path d="M200 50C214 105 246 155 286 178Q264 194 243 181Q221 197 200 184Q179 197 157 181Q136 194 114 178C154 155 186 105 200 50Z" fill="#217a5a"/>
+<path d="M200 50C214 105 246 155 286 178Q264 194 243 181Q231 190 218 190Q222 120 200 50Z" fill="#18694c"/>
+</g>
+<path d="M200 22l9 19 21 3-15 15 4 21-19-10-19 10 4-21-15-15 21-3z" fill="#ffe27a" stroke="#10291f" stroke-width="2" stroke-linejoin="round"/>
+<g id="balls"></g>
+<g><ellipse cx="318" cy="450" rx="52" ry="6" fill="#10291f" opacity=".18"/><circle cx="300" cy="432" r="18" fill="#f26a0a"/><path d="M285 441a18 18 0 0 0 33-9 22 22 0 0 1-33 9z" fill="#cf4f00"/><circle cx="337" cy="434" r="16" fill="#ff7d1a"/><path d="M324 443a16 16 0 0 0 29-9 20 20 0 0 1-29 9z" fill="#d95a05"/><path d="M300 415q10-14 22-9-6 12-22 9z" fill="#217a5a"/></g>
+</svg>
+</div></header>
+
+<style>
+#task .in{max-width:760px}
+#task .lead{color:var(--soft);margin:12px 0 28px}
+.q{margin:0 0 30px;padding:0;border:0}
+.q label,.q legend{font-weight:600;font-size:19px;line-height:1.3;padding:0;margin-bottom:10px;display:block}
+.three{display:grid;gap:8px}
+.say{margin:16px 0 0;font-weight:500}.say:empty{display:none}.say.bad{color:var(--red)}
+.note{color:var(--soft);font-size:15px;margin:0 0 16px}
+#done{background:var(--fir);color:#fff;border-radius:20px;padding:28px}#done p{margin:10px 0 20px}
+</style>
+<main>
+<section class="band" id="task"><div class="in">
+<div id="done" hidden><h2>Your bauble is on the tree</h2><p>Everyone can read your answer at the bottom of the page. You can edit it from this device.</p>
+<div class="row"><button id="b-edit" type="button">Edit my answer</button><button id="b-more" type="button" class="alt">Add another one</button></div></div>
+<form id="form" novalidate>
+<h2 id="f-title">Your answers</h2>
+<p class="lead">Answer the questions you like and skip the rest. Your draft is kept on this device.</p>
+<div class="q"><label for="f-name">What is your name?</label><input id="f-name" maxlength="40" autocomplete="given-name" placeholder="Name"></div>
+<div id="qs"></div>
+<p class="note">Everyone who can open this site will see your name and answers.</p>
+<div class="row"><button id="b-save">Put it on the tree</button><button id="b-copy" type="button" class="alt">Copy my answers</button><button id="b-cancel" type="button" class="alt" hidden>Cancel</button></div>
+</form>
+<p class="say" id="say" role="status"></p>
+</div></section>
+
+<style>
+#wall{background:var(--fir);color:#fff}
+#tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:22px 0}
+#tools label{font-size:15px;display:grid;gap:6px}
+#list{columns:320px;column-gap:18px}
+.card{break-inside:avoid;background:var(--card);color:var(--ink);border-radius:18px;padding:22px;margin:0 0 18px;scroll-margin-top:20px;overflow-wrap:anywhere}
+.card.hit{outline:4px solid #ffc83d}
+.card h3{margin:0;font-size:21px;display:flex;gap:10px;align-items:center;line-height:1.2}
+.card h3 i{flex:none;width:18px;height:18px;border-radius:50%}
+.card time{color:var(--soft);font-size:14px}
+.card h4{margin:16px 0 2px;font-size:14px;font-weight:500;color:var(--soft)}
+.card p{margin:0;white-space:pre-wrap}.card ul{margin:0;padding-left:20px}
+.card .row{margin-top:16px}.card button{min-height:44px;font-size:15px;padding:8px 16px}
+#empty{font-size:18px;max-width:46ch;margin:18px 0 0}
+</style>
+<section class="band" id="wall"><div class="in">
+<h2 id="w-title">Everyone’s answers</h2>
+<div id="tools" hidden><label>Search by name or word<input id="w-find" type="search"></label><label>Show question<select id="w-q"><option value="">All questions</option></select></label></div>
+<p id="empty" role="status">Loading answers…</p>
+<div id="list"></div>
+</div></section>
+</main>
+<script>
+{
+const Q=[
+ ['thanks','What three things are you grateful for this year?',3],
+ ['moment','Tell us about the best moment you had this year.'],
+ ['proud','What are you proud of, even if nobody knows about it?'],
+ ['hard','What was difficult, and what did it teach you?'],
+ ['person','Who would you like to thank, and what for?'],
+ ['leave','What do you want to leave behind in 2026?'],
+ ['goals','What three things do you want to do in 2027?',3],
+ ['word','What one word will describe your 2027?',1]];
+const COL=['#c4162f','#d9480f','#7b2d8b','#1769aa','#a8155e','#8a5a00'];
+const SPOT=[[200,212],[125,257],[250,360],[172,165],[275,257],[100,366],[200,318],[228,165],[150,360],[300,366],[175,257],[242,212],[145,318],[200,125],[255,318],[158,212],[225,257],[200,368]];
+const $=i=>document.getElementById(i);
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const str=v=>typeof v==='string'?v:'';
+const KEY='ny-2027-draft';
+let own={};try{own=JSON.parse(localStorage.getItem('ny-2027-own'))||{}}catch{}
+const keepOwn=()=>{try{localStorage.setItem('ny-2027-own',JSON.stringify(own))}catch{}};
+const rnd=()=>[...crypto.getRandomValues(new Uint8Array(12))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const API='https://script.google.com/macros/s/AKfycbztj66rsGaYrzzrkwOokLXDM6qEYz4d7ecy_rxQsY05H1pYaj-qGsOcGJclQlDLHz_SOg/exec';
+const call=async(fn,...args)=>{const r=await fetch(API,{method:'POST',credentials:'omit',body:JSON.stringify({fn,args})});const o=await r.json();if(o.error)throw o;return o};
+let fresh=null,seq=0,state='wait',loaded=false,rows=[],editing=null,more=false,busy=false;
+
+for(const [id,text,n] of Q){
+  if(n===3){
+    const box=el('div',{className:'three'});
+    for(let i=0;i<3;i++){const f=el('input',{id:`q-${id}-${i}`,maxLength:200,placeholder:i+1+'.'});f.setAttribute('aria-label',`${text} Answer ${i+1}`);box.append(f)}
+    $('qs').append(el('fieldset',{className:'q'},el('legend',{textContent:text}),box));
+  }else{
+    const f=el(n===1?'input':'textarea',{id:'q-'+id,maxLength:n===1?40:1500});
+    $('qs').append(el('div',{className:'q'},el('label',{htmlFor:'q-'+id,textContent:text}),f));
+  }
+  $('w-q').append(el('option',{value:id,textContent:text}));
+}
+const read=()=>{const a={};for(const [id,,n] of Q)a[id]=n===3?[0,1,2].map(i=>$(`q-${id}-${i}`).value):$('q-'+id).value;return{name:$('f-name').value,a}};
+const fill=d=>{$('f-name').value=str(d?.name);for(const [id,,n] of Q){const v=d?.a?.[id];if(n===3)for(let i=0;i<3;i++)$(`q-${id}-${i}`).value=str(v?.[i]);else $('q-'+id).value=str(v)}};
+const say=(t,bad)=>{$('say').textContent=t;$('say').className='say'+(bad?' bad':'')};
+const keep=()=>{if(editing)return;try{localStorage.setItem(KEY,JSON.stringify(read()))}catch{}};
+const wipe=()=>{fill(null);try{localStorage.removeItem(KEY)}catch{}};
+const draft=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch{return null}};
+const color=id=>COL[[...id].reduce((s,c)=>(s*31+c.charCodeAt(0))>>>0,7)%COL.length];
+const mine=()=>rows.find(r=>own[r.id]);
+const lines=(v)=>Array.isArray(v)?v.map(str).filter(s=>s.trim()):str(v).trim()?[str(v)]:[];
+
+function mode(){
+  const done=!!mine()&&!editing&&!more;
+  $('done').hidden=!done;$('form').hidden=done;
+  $('b-cancel').hidden=!editing&&!more;
+  $('f-title').textContent=editing?'Edit your answer':'Your answers';
+  $('b-save').textContent=editing?'Save changes':'Put it on the tree';
+}
+function edit(r){editing=r.id;more=false;fill(r.d);say('');mode();$('task').scrollIntoView();$('f-name').focus({preventScroll:true})}
+function tree(){
+  const NS='http://www.w3.org/2000/svg',s=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+  $('balls').replaceChildren(...rows.slice(0,SPOT.length).map((r,i)=>{
+    const [x,y]=SPOT[i],n=str(r.d.name).trim()||'Guest',g=s('g',{class:'ball',tabindex:0,role:'button','aria-label':'Answer from '+n,transform:`translate(${x} ${y})`});
+    const t=s('text',{y:5.5});t.textContent=[...n][0].toUpperCase();
+    const h=s('title',{});h.textContent=n;
+    g.append(h,s('rect',{x:-4,y:-21,width:8,height:7,rx:2,fill:'#ffe27a'}),s('circle',{r:16,fill:color(r.id)}),s('path',{d:'M-10-5a11 11 0 0 1 7-6',stroke:'#fff','stroke-width':3,'stroke-linecap':'round',fill:'none',opacity:.7}),t);
+    const go=()=>{$('w-find').value='';$('w-q').value='';wall();const c=$('card-'+r.id);document.querySelectorAll('.hit').forEach(e=>e.classList.remove('hit'));c?.classList.add('hit');c?.scrollIntoView({block:'center'})};
+    g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+    return g}));
+}
+function wall(){
+  const f=$('w-find').value.trim().toLowerCase(),q=$('w-q').value;
+  const cards=[];
+  for(const r of rows){
+    const parts=Q.filter(([id])=>!q||id===q).map(([id,t])=>[t,lines(r.d.a?.[id])]).filter(p=>p[1].length);
+    const name=str(r.d.name).trim()||'Guest';
+    if(!parts.length||f&&!(name+' '+parts.flatMap(p=>p[1]).join(' ')).toLowerCase().includes(f))continue;
+    const dot=el('i');dot.style.background=color(r.id);
+    const c=el('article',{className:'card',id:'card-'+r.id},el('h3',{},dot,name));
+    if(Number.isFinite(r.d.at))c.append(el('time',{textContent:new Date(r.d.at).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}));
+    for(const [t,v] of parts){c.append(el('h4',{textContent:t}));c.append(v.length>1?el('ul',{},...v.map(x=>el('li',{textContent:x}))):el('p',{textContent:v[0]}))}
+    if(own[r.id]){
+      const del=el('button',{type:'button',className:'alt',textContent:'Delete'});let sure=false;
+      del.onclick=async()=>{if(!sure){sure=true;del.textContent='Really delete?';return}
+        del.disabled=true;try{await call('removeAnswer',r.id,own[r.id]);seq++;delete own[r.id];keepOwn();rows=rows.filter(x=>x.id!==r.id);if(editing===r.id){editing=null;fill(draft())}mode();tree();wall()}catch{del.disabled=false;del.textContent='Failed, try again'}};
+      c.append(el('div',{className:'row'},el('button',{type:'button',className:'alt',textContent:'Edit',onclick:()=>edit(r)}),del));
+    }
+    cards.push(c);
+  }
+  $('list').replaceChildren(...cards);
+  $('tools').hidden=!rows.length;
+  $('w-title').textContent=rows.length?`Everyone’s answers: ${rows.length}`:'Everyone’s answers';
+  $('empty').hidden=cards.length>0;
+  $('empty').textContent=rows.length?'Nothing found. Try another word or question.':
+    state==='slow'?'We can’t load the answers yet. Still trying…':
+    loaded?'Nothing here yet. Hang the first bauble!':'Loading answers…';
+}
+const asText=()=>{const d=read();return[d.name.trim(),...Q.flatMap(([id,t])=>{const v=lines(d.a[id]);return v.length?['',t,...v.map(x=>v.length>1?'– '+x:x)]:[]})].join('\n').trim()};
+
+$('form').addEventListener('input',keep);
+$('w-find').oninput=wall;$('w-q').onchange=wall;
+$('b-edit').onclick=()=>edit(mine());
+$('b-more').onclick=()=>{more=true;fill(draft());say('');mode();$('f-name').focus()};
+$('b-cancel').onclick=()=>{editing=null;more=false;fill(draft());say('');mode()};
+$('b-copy').onclick=async()=>{const t=asText();if(!t)return say('Write something first.',1);try{await navigator.clipboard.writeText(t);say('Answers copied.')}catch{say('Could not copy. Please select the text yourself.',1)}};
+$('form').onsubmit=async e=>{
+  e.preventDefault();if(busy)return;
+  const d=read();d.name=d.name.trim();
+  if(!d.name){say('Please write your name.',1);$('f-name').focus();return}
+  if(!Q.some(([id])=>lines(d.a[id]).length))return say('Please answer at least one question.',1);
+  const id=editing||(fresh||={id:'g'+rnd(),key:rnd()}).id,key=own[id]||fresh.key;
+  busy=true;$('b-save').disabled=true;say('Saving…');
+  try{
+    const saved=await call('saveAnswer',JSON.stringify({id,key,edit:!!editing,name:d.name,a:d.a}));
+    seq++;own[id]=key;keepOwn();fresh=null;d.at=saved.at;
+    const was=editing;editing=null;more=false;if(was)fill(draft());else wipe();
+    rows=[{id,d},...rows.filter(r=>r.id!==id)].sort((a,b)=>b.d.at-a.d.at);
+    say(was?'Changes saved.':'Done! Your bauble is on the tree.');mode();tree();wall();
+  }catch(x){
+    say(x?.error==='gone'?'The site owner has already deleted this answer.':x?.error==='full'?'There is no more space for answers. Please tell the site owner.':'Could not save. Keep this page open and try again.',1);
+  }finally{busy=false;$('b-save').disabled=false}
+};
+
+$('b-go').onclick=()=>$('task').scrollIntoView({behavior:'smooth'});
+async function load(){
+  const n=seq;
+  try{const o=await call('listAnswers');if(n!==seq||busy)return;
+    const next=JSON.stringify(o.rows);loaded=true;state='ok';
+    if(next!==load.last){load.last=next;rows=o.rows.sort((a,b)=>b.d.at-a.d.at);mode();tree();if(!$('list').contains(document.activeElement))wall();else load.last=''}
+    else if(!rows.length)wall();
+  }catch{if(!loaded){state='slow';wall()}}
+}
+fill(draft());mode();tree();wall();load();
+setInterval(()=>{if(!document.hidden)load()},60000);
+}
+</script>
+</body>
+</html>
